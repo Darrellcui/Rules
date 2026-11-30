@@ -32,6 +32,7 @@ host, stun.callromania.ro, proxy
 host, stun.carlovizzini.it, proxy
 host, stun.cellmail.com, proxy
 host, stun.chat.bilibili.com, proxy
+host, stun.chatous.com, proxy
 host, stun.cheapvoip.com, proxy
 host, stun.clickphone.ro, proxy
 host, stun.cloudflare.com, proxy
@@ -200,7 +201,6 @@ host, stun.thebrassgroup.it, proxy
 host, stun.thinkrosystem.com, proxy
 host, stun.threema.ch, proxy
 host, stun.tichiamo.it, proxy
-host, stun.tis-dialog.ru, proxy
 host, stun.totalcom.info, proxy
 host, stun.ttmath.org, proxy
 host, stun.tula.nu, proxy
