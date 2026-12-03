@@ -16,7 +16,6 @@ host, stun.actionvoip.com, proxy
 host, stun.alphacron.de, proxy
 host, stun.alpirsbacher.de, proxy
 host, stun.annatel.net, proxy
-host, stun.arkh-edu.ru, proxy
 host, stun.atagverwarming.nl, proxy
 host, stun.autosystem.com, proxy
 host, stun.axialys.net, proxy
@@ -35,8 +34,10 @@ host, stun.chatous.com, proxy
 host, stun.cheapvoip.com, proxy
 host, stun.clickphone.ro, proxy
 host, stun.cloudflare.com, proxy
+host, stun.commpeak.com, proxy
 host, stun.comrex.com, proxy
 host, stun.cope.es, proxy
+host, stun.corvaglianetworks.com, proxy
 host, stun.crimeastar.net, proxy
 host, stun.ctafauni.it, proxy
 host, stun.dcalling.de, proxy
@@ -200,7 +201,6 @@ host, stun.thebrassgroup.it, proxy
 host, stun.thinkrosystem.com, proxy
 host, stun.threema.ch, proxy
 host, stun.tichiamo.it, proxy
-host, stun.tis-dialog.ru, proxy
 host, stun.totalcom.info, proxy
 host, stun.ttmath.org, proxy
 host, stun.tula.nu, proxy

@@ -1,6 +1,6 @@
 # Meta.list：由 scripts/build_meta.py 自动生成，请勿手改
-# 来源：Facebook.list 570，Whatsapp.list 17，geosite/meta 556，meta_extra.txt 11
-# 合计 HOST-SUFFIX 557，HOST-KEYWORD 3，IP-CIDR 34，IP-ASN 1，共 595 条
+# 来源：Facebook.list 570，Whatsapp.list 17，geosite/meta 557，meta_extra.txt 11
+# 合计 HOST-SUFFIX 558，HOST-KEYWORD 3，IP-CIDR 34，IP-ASN 1，共 596 条
 HOST-SUFFIX,aboutfacebook.com,Meta
 HOST-SUFFIX,accessfacebookfromschool.com,Meta
 HOST-SUFFIX,accountkit.com,Meta
@@ -532,6 +532,7 @@ HOST-SUFFIX,theinstagramhack.com,Meta
 HOST-SUFFIX,threads.com,Meta
 HOST-SUFFIX,threads.net,Meta
 HOST-SUFFIX,toplayerserver.com,Meta
+HOST-SUFFIX,vibes.ai,Meta
 HOST-SUFFIX,viewpointsfromfacebook.com,Meta
 HOST-SUFFIX,wa.me,Meta
 HOST-SUFFIX,web-instagram.net,Meta
