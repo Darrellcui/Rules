@@ -1,6 +1,6 @@
 # STUN.list：由 scripts/build_chinamax.py 自动生成，请勿手改
 # 来源：pradt2/always-online-stun + scripts/stun_extra.txt
-# 共 254 个主机名；host 精确规则优先级最高，可压过 ChinaMax 的后缀规则
+# 共 251 个主机名；host 精确规则优先级最高，可压过 ChinaMax 的后缀规则
 host, global.stun.twilio.com, proxy
 host, relay.webwormhole.io, proxy
 host, stun.1-voip.com, proxy
@@ -30,7 +30,6 @@ host, stun.callromania.ro, proxy
 host, stun.carlovizzini.it, proxy
 host, stun.cellmail.com, proxy
 host, stun.chat.bilibili.com, proxy
-host, stun.chatous.com, proxy
 host, stun.cheapvoip.com, proxy
 host, stun.clickphone.ro, proxy
 host, stun.cloudflare.com, proxy
@@ -43,7 +42,6 @@ host, stun.ctafauni.it, proxy
 host, stun.dcalling.de, proxy
 host, stun.diallog.com, proxy
 host, stun.dls.net, proxy
-host, stun.dunyatelekom.com, proxy
 host, stun.dus.net, proxy
 host, stun.easybell.de, proxy
 host, stun.easyvoip.com, proxy
@@ -80,7 +78,6 @@ host, stun.hitv.com, proxy
 host, stun.hoiio.com, proxy
 host, stun.hot-chilli.net, proxy
 host, stun.imafex.sk, proxy
-host, stun.infra.net, proxy
 host, stun.internetcalls.com, proxy
 host, stun.intervoip.com, proxy
 host, stun.ipfire.org, proxy
