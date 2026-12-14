@@ -1,6 +1,6 @@
 # STUN.list：由 scripts/build_chinamax.py 自动生成，请勿手改
 # 来源：pradt2/always-online-stun + scripts/stun_extra.txt
-# 共 251 个主机名；host 精确规则优先级最高，可压过 ChinaMax 的后缀规则
+# 共 238 个主机名；host 精确规则优先级最高，可压过 ChinaMax 的后缀规则
 host, global.stun.twilio.com, proxy
 host, relay.webwormhole.io, proxy
 host, stun.1-voip.com, proxy
@@ -42,6 +42,7 @@ host, stun.ctafauni.it, proxy
 host, stun.dcalling.de, proxy
 host, stun.diallog.com, proxy
 host, stun.dls.net, proxy
+host, stun.dunyatelekom.com, proxy
 host, stun.dus.net, proxy
 host, stun.easybell.de, proxy
 host, stun.easyvoip.com, proxy
@@ -56,7 +57,6 @@ host, stun.fitauto.ru, proxy
 host, stun.flashdance.cx, proxy
 host, stun.fmo.de, proxy
 host, stun.framasoft.org, proxy
-host, stun.freecall.com, proxy
 host, stun.freeswitch.org, proxy
 host, stun.freevoipdeal.com, proxy
 host, stun.frozenmountain.com, proxy
@@ -78,6 +78,7 @@ host, stun.hitv.com, proxy
 host, stun.hoiio.com, proxy
 host, stun.hot-chilli.net, proxy
 host, stun.imafex.sk, proxy
+host, stun.infra.net, proxy
 host, stun.internetcalls.com, proxy
 host, stun.intervoip.com, proxy
 host, stun.ipfire.org, proxy
@@ -88,7 +89,6 @@ host, stun.it1.hr, proxy
 host, stun.jabbim.cz, proxy
 host, stun.jumblo.com, proxy
 host, stun.junet.se, proxy
-host, stun.justvoip.com, proxy
 host, stun.kanojo.de, proxy
 host, stun.kaseya.com, proxy
 host, stun.komsa.de, proxy
@@ -101,7 +101,6 @@ host, stun.levigo.de, proxy
 host, stun.lineaencasa.com, proxy
 host, stun.linphone.org, proxy
 host, stun.linuxtrent.it, proxy
-host, stun.liveo.fr, proxy
 host, stun.lleida.net, proxy
 host, stun.localphone.com, proxy
 host, stun.logic.ky, proxy
@@ -136,7 +135,6 @@ host, stun.peethultra.be, proxy
 host, stun.planetarium.com.br, proxy
 host, stun.poetamatusel.org, proxy
 host, stun.poivy.com, proxy
-host, stun.powervoip.com, proxy
 host, stun.ppdi.com, proxy
 host, stun.pure-ip.com, proxy
 host, stun.qcol.net, proxy
@@ -166,8 +164,6 @@ host, stun.siptrunk.com, proxy
 host, stun.sipy.cz, proxy
 host, stun.sky.od.ua, proxy
 host, stun.skydrone.aero, proxy
-host, stun.smartvoip.com, proxy
-host, stun.smsdiscount.com, proxy
 host, stun.smslisto.com, proxy
 host, stun.soho66.co.uk, proxy
 host, stun.solcon.nl, proxy
@@ -217,22 +213,15 @@ host, stun.voip.aebc.com, proxy
 host, stun.voip.blackberry.com, proxy
 host, stun.voip.eutelia.it, proxy
 host, stun.voipblast.com, proxy
-host, stun.voipbuster.com, proxy
-host, stun.voipbusterpro.com, proxy
 host, stun.voipcheap.com, proxy
 host, stun.voipconnect.com, proxy
-host, stun.voipdiscount.com, proxy
-host, stun.voipfibre.com, proxy
 host, stun.voipgain.com, proxy
 host, stun.voipgate.com, proxy
 host, stun.voipgrid.nl, proxy
 host, stun.voipia.net, proxy
-host, stun.voipinfocenter.com, proxy
 host, stun.voippro.com, proxy
-host, stun.voipraider.com, proxy
 host, stun.voipstunt.com, proxy
 host, stun.voipvoice.it, proxy
-host, stun.voipwise.com, proxy
 host, stun.voipxs.nl, proxy
 host, stun.voipzoom.com, proxy
 host, stun.vomessen.de, proxy
@@ -241,8 +230,6 @@ host, stun.vozelia.com, proxy
 host, stun.voztele.com, proxy
 host, stun.voztovoice.org, proxy
 host, stun.waterpolopalermo.it, proxy
-host, stun.wcoil.com, proxy
-host, stun.webcalldirect.com, proxy
 host, stun.webfreak.org, proxy
 host, stun.wemag.com, proxy
 host, stun.westtel.ky, proxy
