@@ -1,3 +1,3 @@
-host, configuration.ls.apple.com, mapslock
-host, gspe35-ssl.ls.apple.com, mapslock
-host, gspe35-ssl.ls.apple.cn, mapslock
+host, configuration.ls.apple.com
+host, gspe35-ssl.ls.apple.com
+host, gspe35-ssl.ls.apple.cn
