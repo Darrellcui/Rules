@@ -13,7 +13,6 @@ PROTECTED_LISTS = [BM.format(n) for n in (
     "Twitter", "Claude", "Line", "Google", "LinkedIn", "OpenAI",
     "YouTube", "TikTok", "Microsoft", "LineTV", "Netflix", "PayPal",
 )] + [
-    "https://raw.githubusercontent.com/Darrellcui/Rules/refs/heads/main/Quantumult/MultiRules.list",
     "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/main/Rules/Services/Paypal.list",
 ]
 STUN_LISTS = [
@@ -26,8 +25,13 @@ STUN_OUTPUT = ROOT.parent / "Quantumult" / "STUN.list"
 MIN_STUN = 100  # 公共列表正常有两百多个主机名
 EXCLUDE_FILE = ROOT / "chinamax_exclude.txt"
 OUTPUT = ROOT.parent / "Quantumult" / "ChinaMax_Clean.list"
-# 同一次运行中由 build_meta.py 先生成的本地列表，同样视为受保护的境外服务
-PROTECTED_LOCAL = [ROOT.parent / "Quantumult" / "Meta.list"]
+# 仓库内的本地列表，同样视为受保护的境外服务：
+# Meta.list 由同一次运行中的 build_meta.py 先生成；MultiRules.list 直接读工作区，
+# 避免 push 触发时 raw.githubusercontent.com 的 5 分钟 CDN 缓存返回旧版本
+PROTECTED_LOCAL = [
+    ROOT.parent / "Quantumult" / "Meta.list",
+    ROOT.parent / "Quantumult" / "MultiRules.list",
+]
 MIN_RULES = 100_000  # 上游正常规模约 12 万条，低于此值视为拉取异常
 
 

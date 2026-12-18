@@ -1,7 +1,7 @@
 # NAME: MultiRules
 # AUTHOR: Darrell Cui
-# REPO: https://github.com/Darrellcui/QuanX/
-# UPDATED: 2026-07-09
+# REPO: https://github.com/Darrellcui/Rules
+# UPDATED: 2026-12-18
 # FORMAT: Quantumult X (host / host-suffix / ip-cidr / ip6-cidr)
 
 # ===== Apple =====
@@ -13,7 +13,6 @@ host-suffix, apple.com.edgekey.net, Apple
 host, guzzoni.apple.com, Apple
 host-suffix, smoot.apple.com, Apple
 host-suffix, siri.apple.com, Apple
-host-suffix, gspe1-ssl.ls.apple.com, Apple
 host-suffix, ls.apple.com, Apple
 host-suffix, apps.mzstatic.com, Apple
 # Apple Relay / Private Cloud Compute
@@ -31,15 +30,15 @@ host, mask-api.fe.apple-dns.net, Apple
 host, mask-t.apple-dns.net, Apple
 host, mask.apple-dns.net, Apple
 # Apple IP ranges
-ip-cidr, 17.249.0.0/16, Apple, no-resolve
-ip-cidr, 17.252.0.0/16, Apple, no-resolve
-ip-cidr, 17.57.144.0/22, Apple, no-resolve
-ip-cidr, 17.188.128.0/18, Apple, no-resolve
-ip-cidr, 17.188.20.0/23, Apple, no-resolve
-ip6-cidr, 2620:149:a44::/48, Apple, no-resolve
-ip6-cidr, 2403:300:a42::/48, Apple, no-resolve
-ip6-cidr, 2403:300:a51::/48, Apple, no-resolve
-ip6-cidr, 2a01:b740:a42::/48, Apple, no-resolve
+ip-cidr, 17.249.0.0/16, Apple
+ip-cidr, 17.252.0.0/16, Apple
+ip-cidr, 17.57.144.0/22, Apple
+ip-cidr, 17.188.128.0/18, Apple
+ip-cidr, 17.188.20.0/23, Apple
+ip6-cidr, 2620:149:a44::/48, Apple
+ip6-cidr, 2403:300:a42::/48, Apple
+ip6-cidr, 2403:300:a51::/48, Apple
+ip6-cidr, 2a01:b740:a42::/48, Apple
 
 # ===== EU =====
 # Placed before US so equip.uk.equifax.com resolves to EU instead of the US equifax.com rule
