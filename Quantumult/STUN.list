@@ -38,6 +38,7 @@ host, stun.commpeak.com, proxy
 host, stun.comrex.com, proxy
 host, stun.cope.es, proxy
 host, stun.corvaglianetworks.com, proxy
+host, stun.crimeastar.net, proxy
 host, stun.ctafauni.it, proxy
 host, stun.dcalling.de, proxy
 host, stun.diallog.com, proxy
@@ -242,7 +243,6 @@ host, stun.wcoil.com, proxy
 host, stun.webcalldirect.com, proxy
 host, stun.webfreak.org, proxy
 host, stun.wemag.com, proxy
-host, stun.westtel.ky, proxy
 host, stun.wia.cz, proxy
 host, stun.wtfismyip.com, proxy
 host, stun.yesdates.com, proxy
